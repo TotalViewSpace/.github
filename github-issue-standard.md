@@ -65,7 +65,8 @@ Pinned fields per type (a field shows in the issue sidebar only if pinned; set i
 
 - Live in the org repo `TotalViewSpace/.github`: Bug, Feature, Task, Requirement, Risk, Action, Meeting.
 - Each sets `type:` and has no `projects:`; issues reach projects through the project's auto-add workflow (filter on repo and/or `prj:` label).
-- To verify: that default forms from a private `.github` repo apply on the org's plan, and the auto-add workflow limit per project.
+- `TotalViewSpace/.github` must stay public: with the repo private, the org forms did not appear in other repos; after making it public (13 Dec 2026) all 14 forms appear in MyView. Keep it free of confidential content.
+- To verify: the auto-add workflow limit per project.
 
 ## 2. Repository level
 
