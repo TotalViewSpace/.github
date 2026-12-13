@@ -1,6 +1,7 @@
 name: Bug
 description: Something does not work as specified
 title: '[component] [short description]'
+type: Bug
 body:
 - type: markdown
   attributes:

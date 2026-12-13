@@ -1,6 +1,7 @@
 name: Risk
 description: Risk register entry (ECSS-M-ST-80)
 title: R-[nn] [risk]
+type: Risk
 body:
 - type: markdown
   attributes:

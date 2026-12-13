@@ -1,6 +1,7 @@
 name: Meeting
 description: Agenda and minutes of a meeting
 title: MoM YYYY-MM-DD [meeting]
+type: Meeting
 body:
 - type: markdown
   attributes:

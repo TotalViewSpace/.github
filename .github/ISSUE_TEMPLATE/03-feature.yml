@@ -1,6 +1,7 @@
 name: Feature
 description: New capability or change to an existing one
 title: '[component] [feature]'
+type: Feature
 body:
 - type: markdown
   attributes:

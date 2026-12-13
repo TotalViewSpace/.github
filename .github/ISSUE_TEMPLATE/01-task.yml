@@ -1,6 +1,7 @@
 name: Task
 description: A piece of work with a clear done criterion
 title: '[task]'
+type: Task
 body:
 - type: markdown
   attributes:

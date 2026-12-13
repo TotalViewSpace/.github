@@ -1,6 +1,7 @@
 name: Action
 description: Action from a meeting, review or decision
 title: AI-[meeting or review]-[nn] [action]
+type: Action
 body:
 - type: markdown
   attributes:
