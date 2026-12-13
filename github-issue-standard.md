@@ -1,6 +1,6 @@
 # TotalView GitHub issue standard
 
-Adopted 13 Dec 2026 for all TotalView projects (org TotalViewSpace). Status: agreed design, not yet implemented. Org-level changes (issue types, issue fields, `.github` repo) need the org owner's agreement before they are made.
+Adopted 13 Dec 2026 for all TotalView projects (org TotalViewSpace). Status on 13 Dec 2026: organization level implemented (14 issue types, 9 issue fields, generic forms in `TotalViewSpace/.github`). Repository and project levels are applied project by project; existing projects (hs-p11 / #9, MyView #8, BakerNunn #5) are not migrated yet. Further org-level changes need the org owner's agreement.
 
 Rule for placing anything: does it belong to the issue wherever it goes (organization), to the codebase (repository), or to the contract or plan (project)?
 
@@ -15,7 +15,7 @@ Rule for placing anything: does it belong to the issue wherever it goes (organiz
 | Quality / ESA | RID, NCR/RFD/RFW |
 
 - Types replace `type: X` labels.
-- The existing org types "1. Requirement", "2. Verification (Design)", "3. Validation (Test)" are used by Axis 3; renaming them needs the org owner's agreement.
+- The former types "1. Requirement", "2. Verification (Design)", "3. Validation (Test)" (used by Axis 3) were renamed to Requirement, Verification, Validation on 13 Dec 2026. Project views filtering on the old names must be updated by hand.
 
 Not types (mapped instead):
 
