@@ -1,7 +1,7 @@
 name: Requirement
 description: Requirement at any level (SOW, SRD, user, system, HW, SW)
 title: '[Req ID] [short title]'
-type: 1. Requirement
+type: Requirement
 body:
 - type: markdown
   attributes:
