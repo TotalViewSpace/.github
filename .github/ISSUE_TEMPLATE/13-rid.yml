@@ -1,0 +1,50 @@
+name: RID
+description: Review Item Discrepancy raised at a review
+title: RID-[review]-[nnn] [subject]
+type: RID
+body:
+- type: markdown
+  attributes:
+    value: After creating the issue, set the issue fields (Priority, Target date), the GitHub Milestone (the review) and the project fields in the panel on the right.
+- type: input
+  id: doc
+  attributes:
+    label: Document, issue and section
+    placeholder: D-05 issue 2.0, section 4.2
+  validations:
+    required: true
+- type: input
+  id: author
+  attributes:
+    label: Raised by (name, organisation)
+- type: textarea
+  id: problem
+  attributes:
+    label: Observation / discrepancy
+  validations:
+    required: true
+- type: textarea
+  id: recommendation
+  attributes:
+    label: Recommendation
+- type: textarea
+  id: answer
+  attributes:
+    label: Contractor answer
+- type: dropdown
+  id: disposition
+  attributes:
+    label: Disposition
+    options:
+    - Open
+    - Agreed - update document
+    - Agreed - action
+    - Rejected
+    - Closed
+- type: textarea
+  id: trace
+  attributes:
+    label: Traceability
+    description: List related issues as #n, separated by commas.
+    value: |
+      Raised on (deliverable): #

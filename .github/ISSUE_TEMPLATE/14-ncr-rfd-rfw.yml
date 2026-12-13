@@ -1,0 +1,55 @@
+name: NCR / RFD / RFW
+description: Non-conformance report, request for deviation or request for waiver (ECSS-Q-ST-10-09)
+title: '[NCR|RFD|RFW]-[nnn] [subject]'
+type: NCR/RFD/RFW
+body:
+- type: markdown
+  attributes:
+    value: After creating the issue, set the issue fields (Priority, Req ID of the affected requirement, Target date) and the project fields in the panel on the right.
+- type: dropdown
+  id: kind
+  attributes:
+    label: Kind
+    options:
+    - NCR
+    - RFD (deviation, before manufacture)
+    - RFW (waiver, after manufacture)
+  validations:
+    required: true
+- type: dropdown
+  id: class
+  attributes:
+    label: Classification
+    options:
+    - Major
+    - Minor
+  validations:
+    required: true
+- type: input
+  id: item
+  attributes:
+    label: Item / model and configuration
+  validations:
+    required: true
+- type: textarea
+  id: desc
+  attributes:
+    label: Description and requirement affected
+  validations:
+    required: true
+- type: textarea
+  id: cause
+  attributes:
+    label: Root cause
+- type: textarea
+  id: disposition
+  attributes:
+    label: Proposed disposition and corrective action
+- type: textarea
+  id: trace
+  attributes:
+    label: Traceability
+    description: List related issues as #n, separated by commas.
+    value: |
+      Raised by (verification / validation): #
+      Affects requirement: #

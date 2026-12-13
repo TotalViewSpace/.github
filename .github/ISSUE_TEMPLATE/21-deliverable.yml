@@ -1,0 +1,31 @@
+name: Deliverable
+description: Contract deliverable (document, software, hardware, data) with its issue plan
+title: '[D-no.] [deliverable title]'
+type: Deliverable
+body:
+- type: markdown
+  attributes:
+    value: After creating the issue, set the issue fields and the project fields (Deliverable no., DRD, Responsible member and the others) in the panel on the right. For each planned issue, open a Milestone issue (kind Document delivery) as a sub-issue of this deliverable and give that sub-issue the GitHub Milestone of its review. Do not set a GitHub Milestone on the deliverable itself.
+- type: textarea
+  id: scope
+  attributes:
+    label: Scope and contents
+  validations:
+    required: true
+- type: textarea
+  id: plan
+  attributes:
+    label: Issue plan
+    description: One line per planned issue
+    value: |
+      | Issue | Review | Due |
+      |---|---|---|
+      |  |  |  |
+- type: textarea
+  id: trace
+  attributes:
+    label: Traceability
+    description: List related issues as #n, separated by commas.
+    value: |
+      Produced by (work package): #
+      Requires (SOW items): #

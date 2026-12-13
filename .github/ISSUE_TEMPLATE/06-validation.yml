@@ -1,0 +1,34 @@
+name: Validation
+description: Test or demonstration that the product meets the user needs in its intended environment
+title: VAL-[nn] [validation]
+type: Validation
+body:
+- type: markdown
+  attributes:
+    value: After creating the issue, set the issue fields (Req level, Target date) and the project fields in the panel on the right.
+- type: textarea
+  id: objective
+  attributes:
+    label: User need, scenario and success criteria
+  validations:
+    required: true
+- type: textarea
+  id: setup
+  attributes:
+    label: Product version, environment and participants
+- type: textarea
+  id: procedure
+  attributes:
+    label: Procedure reference / steps
+- type: textarea
+  id: result
+  attributes:
+    label: Result and evidence
+    description: Report reference, user feedback, NCRs raised
+- type: textarea
+  id: trace
+  attributes:
+    label: Traceability
+    description: List related issues as #n, separated by commas. Add predecessors as blocked-by relationships.
+    value: |
+      Validates (user requirements): #

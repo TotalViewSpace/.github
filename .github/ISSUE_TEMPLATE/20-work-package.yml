@@ -1,0 +1,31 @@
+name: Work Package
+description: WBS work package or WBS group (a group is a Work Package with sub-issues)
+title: '[WBS code] [WP title]'
+type: Work Package
+body:
+- type: markdown
+  attributes:
+    value: After creating the issue, set the issue fields (Priority, Effort, Start date, Target date) and the project fields (WBS code, Lead and the others) in the panel on the right. Add it as a sub-issue of its parent WBS group.
+- type: textarea
+  id: objectives
+  attributes:
+    label: Objectives and tasks
+  validations:
+    required: true
+- type: textarea
+  id: outputs
+  attributes:
+    label: Outputs
+    description: Deliverables and other outputs; reference deliverable issues as #n
+- type: textarea
+  id: inputs
+  attributes:
+    label: Inputs and dependencies
+    description: Add predecessors also as blocked-by relationships
+- type: textarea
+  id: trace
+  attributes:
+    label: Traceability
+    description: List related issues as #n, separated by commas.
+    value: |
+      Produces: #

@@ -1,0 +1,21 @@
+name: Milestone / event
+description: Contract or payment milestone, measurable event, penalised deadline or document delivery
+title: '[code] [milestone]'
+type: Milestone
+body:
+- type: markdown
+  attributes:
+    value: After creating the issue, set the issue fields (Target date), the GitHub Milestone (review gate, if any) and the project fields (Milestone kind and the others) in the panel on the right. A document delivery is a sub-issue of its Deliverable.
+- type: textarea
+  id: criteria
+  attributes:
+    label: Completion criteria and evidence
+  validations:
+    required: true
+- type: textarea
+  id: trace
+  attributes:
+    label: Traceability
+    description: List related issues as #n, separated by commas. Add predecessors as blocked-by relationships.
+    value: |
+      Relates to: #

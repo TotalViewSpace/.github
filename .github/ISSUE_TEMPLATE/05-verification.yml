@@ -1,0 +1,35 @@
+name: Verification
+description: Verification of requirements by test, analysis, review of design or inspection
+title: VER-[nn] [verification]
+type: Verification
+body:
+- type: markdown
+  attributes:
+    value: After creating the issue, set the issue fields (Verification method, Req level, Target date) and the project fields in the panel on the right.
+- type: textarea
+  id: objective
+  attributes:
+    label: Objective and success criteria
+  validations:
+    required: true
+- type: textarea
+  id: setup
+  attributes:
+    label: Item, model and configuration
+    description: For a test, also the facility; for an analysis, the model or tool
+- type: textarea
+  id: procedure
+  attributes:
+    label: Procedure reference / steps
+- type: textarea
+  id: result
+  attributes:
+    label: Result and evidence
+    description: Report reference, data, NCRs raised
+- type: textarea
+  id: trace
+  attributes:
+    label: Traceability
+    description: List related issues as #n, separated by commas. Add predecessors as blocked-by relationships.
+    value: |
+      Verifies (requirements): #
