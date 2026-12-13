@@ -47,6 +47,20 @@ Milestone, two separate jobs:
 
 Projects do not define their own Priority, Start/Finish date, Req ID or Level fields.
 
+Pinned fields per type (a field shows in the issue sidebar only if pinned; set in the UI under Issue fields > field > Pin to types; readable via GraphQL `IssueType.pinnedFields`; max 10 per type):
+
+| Type | Pinned fields |
+|---|---|
+| Requirement | Priority, Req ID, Req level, Req class, Verification method, Compliance |
+| Verification | Priority, Start date, Target date, Req level, Verification method |
+| Validation | Priority, Start date, Target date, Req level |
+| Bug, Feature, Task, Work Package | Priority, Effort, Start date, Target date |
+| Deliverable, Milestone | Priority, Start date, Target date |
+| Risk, Action, RID | Priority, Target date |
+| NCR/RFD/RFW | Priority, Target date, Req ID |
+| Meeting | Start date |
+| Issues without a type | Priority, Effort, Start date, Target date |
+
 ### Generic issue forms
 
 - Live in the org repo `TotalViewSpace/.github`: Bug, Feature, Task, Requirement, Risk, Action, Meeting.
