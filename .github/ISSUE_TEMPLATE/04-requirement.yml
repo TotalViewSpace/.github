@@ -1,0 +1,31 @@
+name: Requirement
+description: Requirement at any level (SOW, SRD, user, system, HW, SW)
+title: '[Req ID] [short title]'
+type: 1. Requirement
+body:
+- type: markdown
+  attributes:
+    value: After creating the issue, set the issue fields Req ID, Req level, Req class, Verification method and Compliance, plus the project fields, in the panel on the right. Add it as a sub-issue of the requirement it derives from.
+- type: textarea
+  id: text
+  attributes:
+    label: Requirement text ("shall")
+  validations:
+    required: true
+- type: textarea
+  id: rationale
+  attributes:
+    label: Rationale
+- type: textarea
+  id: verification
+  attributes:
+    label: Verification approach
+    description: Method, level, model and success criteria
+- type: textarea
+  id: trace
+  attributes:
+    label: Traceability
+    description: List related issues as #n, separated by commas.
+    value: |
+      Derives from: #
+      Verified / validated by: #

@@ -1,0 +1,21 @@
+name: Task
+description: A piece of work with a clear done criterion
+title: '[task]'
+body:
+- type: markdown
+  attributes:
+    value: After creating the issue, set the issue fields (Priority, Effort, Start date, Target date) and the project fields in the panel on the right. If the task belongs to a work package or feature, add it as a sub-issue of that issue.
+- type: textarea
+  id: description
+  attributes:
+    label: Description and done criteria
+  validations:
+    required: true
+- type: textarea
+  id: trace
+  attributes:
+    label: Traceability
+    description: List related issues as #n, separated by commas.
+    value: |
+      Implements: #
+      Relates to: #

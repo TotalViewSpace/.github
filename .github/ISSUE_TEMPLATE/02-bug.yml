@@ -1,0 +1,45 @@
+name: Bug
+description: Something does not work as specified
+title: '[component] [short description]'
+body:
+- type: markdown
+  attributes:
+    value: After creating the issue, set the issue fields (Priority, Effort) and the project fields in the panel on the right.
+- type: textarea
+  id: what
+  attributes:
+    label: What happened
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: What was expected
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+    value: |
+      1.
+      2.
+      3.
+- type: input
+  id: version
+  attributes:
+    label: Version / environment
+    description: Release, commit, deployment (dev, staging, production), browser or OS
+- type: textarea
+  id: logs
+  attributes:
+    label: Logs, screenshots, sample data
+    description: Do not paste credentials, personal data or client-confidential material.
+- type: textarea
+  id: trace
+  attributes:
+    label: Traceability
+    description: List related issues as #n, separated by commas.
+    value: |
+      Violates requirement: #
+      Relates to: #

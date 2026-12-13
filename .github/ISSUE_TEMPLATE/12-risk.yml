@@ -1,0 +1,63 @@
+name: Risk
+description: Risk register entry (ECSS-M-ST-80)
+title: R-[nn] [risk]
+body:
+- type: markdown
+  attributes:
+    value: After creating the issue, set the issue fields and the project fields in the panel on the right. Open mitigation actions as Action issues and add them as sub-issues of this risk.
+- type: textarea
+  id: risk
+  attributes:
+    label: Risk scenario (cause, event, consequence)
+  validations:
+    required: true
+- type: dropdown
+  id: area
+  attributes:
+    label: Area
+    options:
+    - Technical
+    - Schedule
+    - Cost
+    - Programmatic
+    - Regulatory / licensing
+    - Security
+- type: dropdown
+  id: likelihood
+  attributes:
+    label: Likelihood (1-5)
+    options:
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+  validations:
+    required: true
+- type: dropdown
+  id: severity
+  attributes:
+    label: Severity (1-5)
+    options:
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+  validations:
+    required: true
+- type: input
+  id: owner
+  attributes:
+    label: Risk owner
+- type: textarea
+  id: mitigation
+  attributes:
+    label: Mitigation actions and trigger
+- type: textarea
+  id: trace
+  attributes:
+    label: Traceability
+    description: List related issues as #n, separated by commas.
+    value: |
+      Affects: #

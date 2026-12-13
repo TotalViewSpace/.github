@@ -1,0 +1,36 @@
+name: Feature
+description: New capability or change to an existing one
+title: '[component] [feature]'
+body:
+- type: markdown
+  attributes:
+    value: After creating the issue, set the issue fields (Priority, Effort, Start date, Target date) and the project fields in the panel on the right. Break the work down into Task sub-issues.
+- type: textarea
+  id: need
+  attributes:
+    label: Need
+    description: Who needs it and why
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Proposed solution
+- type: textarea
+  id: acceptance
+  attributes:
+    label: Acceptance criteria
+  validations:
+    required: true
+- type: textarea
+  id: alternatives
+  attributes:
+    label: Alternatives considered
+- type: textarea
+  id: trace
+  attributes:
+    label: Traceability
+    description: List related issues as #n, separated by commas.
+    value: |
+      Implements requirement: #
+      Relates to: #

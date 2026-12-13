@@ -1,0 +1,30 @@
+name: Action
+description: Action from a meeting, review or decision
+title: AI-[meeting or review]-[nn] [action]
+body:
+- type: markdown
+  attributes:
+    value: After creating the issue, set the issue fields (Priority, Target date) and the project fields in the panel on the right. Add it as a sub-issue of the meeting or review it comes from.
+- type: input
+  id: owner
+  attributes:
+    label: Owner (name, organisation)
+  validations:
+    required: true
+- type: textarea
+  id: action
+  attributes:
+    label: Action
+  validations:
+    required: true
+- type: textarea
+  id: closure
+  attributes:
+    label: Closure evidence
+- type: textarea
+  id: trace
+  attributes:
+    label: Traceability
+    description: List related issues as #n, separated by commas.
+    value: |
+      Relates to: #

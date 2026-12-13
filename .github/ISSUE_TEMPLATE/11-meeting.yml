@@ -1,0 +1,58 @@
+name: Meeting
+description: Agenda and minutes of a meeting
+title: MoM YYYY-MM-DD [meeting]
+body:
+- type: markdown
+  attributes:
+    value: After creating the issue, set the issue fields and the project fields in the panel on the right. Open each action as an Action issue and add it as a sub-issue of this meeting.
+- type: dropdown
+  id: kind
+  attributes:
+    label: Meeting type
+    options:
+    - Kick-off
+    - Progress meeting (customer)
+    - Milestone review
+    - Technical meeting
+    - Partner / subcontractor meeting
+    - Internal
+  validations:
+    required: true
+- type: input
+  id: date
+  attributes:
+    label: Date, time and place / link
+  validations:
+    required: true
+- type: textarea
+  id: participants
+  attributes:
+    label: Participants (name, organisation)
+  validations:
+    required: true
+- type: textarea
+  id: agenda
+  attributes:
+    label: Agenda
+- type: textarea
+  id: minutes
+  attributes:
+    label: Discussion summary
+- type: textarea
+  id: decisions
+  attributes:
+    label: Decisions
+- type: textarea
+  id: actions
+  attributes:
+    label: Actions
+    value: |
+      | AI no. | Action | Owner | Due |
+      |---|---|---|---|
+      |  |  |  |  |
+- type: checkboxes
+  id: approval
+  attributes:
+    label: Approval
+    options:
+    - label: Minutes circulated and approved
